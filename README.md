@@ -29,14 +29,14 @@ The lowest confirmed single-copy price today is **$21.00**, tied between Target 
 ## 6-Month Price Benchmarks (June–December 2026)
 
 * **Lowest Single-Copy Retail Evidence ($17.50):** Google Search's indexed snapshot of the [Barnes & Noble](https://www.barnesandnoble.com/w/protocols-andrew-d-huberman-phd/1145846225?ean=9781668032145) product page shows `Hardcover. $17.50.` (50% off list) alongside fall 2026 release tags and a November 12, 2026 verified buyer review, before the live page returned to $30.00.
-* 
+  
 * **Used vs. New Distinction:** Some lower listings reflect used copies rather than new ones—for example, [Half Price Books](https://www.hpb.com/protocols-an-operating-manual-for-the-human-body/P-51433334-NEW.html) lists a **Used** hardcover at $17.49 while a **New** hardcover is $25.05.
 
 ## Automated Daily Price-Drop Monitoring
 
 A scheduled daily check is active through **December 10, 2026** with the following rules:
 
-* **Stores Monitored:** [Amazon](https://www.amazon.com/dp/1668032147), [Barnes & Noble](https://www.barnesandnoble.com/w/protocols-andrew-d-huberman-phd/1145846225?ean=9781668032145), [Walmart](https://www.walmart.com/ip/Protocols-An-Operating-Manual-for-the-Human-Body-Hardcover-9781668032145/6287264693), and [Target](https://www.target.com/p/untitled-eg-by-to-be-confirmed-simon-element-hardcover/-/A-92388409).
+* **Stores Monitored:** [Amazon](https://www.amazon.com/dp/1668032147), [Barnes & Noble](https://www.barnesandnoble.com/w/protocols-andrew-d-huberman-phd/1145846225?ean=9781668032145), [Target](https://www.target.com/p/untitled-eg-by-to-be-confirmed-simon-element-hardcover/-/A-92388409), and [Walmart](https://www.walmart.com/ip/Protocols-An-Operating-Manual-for-the-Human-Body-Hardcover-9781668032145/6287264693)
 * **Cadence:** Once daily during the daytime until December 10, 2026.
 * **Alert Condition:** Notify only if a **new hardcover** copy sold **directly by the store itself** drops **below $20.00**.
 * **Restrictions:** Read-only web search; no browser or local computer automation, no sign-in, no cart additions, no ZIP code entry, and no purchases.
