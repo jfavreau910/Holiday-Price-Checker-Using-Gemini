@@ -1,10 +1,12 @@
 [readme.md](https://github.com/user-attachments/files/35891383/readme.md)
 # Holiday-Price-Checker-Using-Gemini
-Created a Holiday Price Checker & Monitoring Guide Using Gemini's Hydrogen Model
+I created a Holiday Price Checker & Monitoring Guide Using Gemini's Hydrogen Model
 
 This document summarizes the US retail pricing, discount context, 6-month price benchmarks, and daily price-drop monitoring setup for a **new, hardcover** copy of *Protocols: An Operating Manual for the Human Body* by Andrew D. Huberman, Ph.D. (published by S&S/Simon Element on September 15, 2026; ISBN-13: `9781668032145`, ISBN-10: `1668032147`).
 
 All checks were conducted on **December 4, 2026** using web search and public page inspection only—without signing in, entering a ZIP code, adding items to a cart, or using personal account data.
+
++++++++++++++Insert prompt message++++++++++++++++++=
 
 ## Current Storefront Pricing (December 4, 2026)
 
@@ -12,12 +14,13 @@ The lowest confirmed single-copy price today is **$21.00**, tied between Target 
 
 | Store | Seller | Price (New Hardcover) | Shipping Cost | Product Page |
 | :--- | :--- | :--- | :--- | :--- |
+| **Amazon** | not confirmed | not confirmed | not confirmed | [Amazon product page](https://www.amazon.com/dp/1668032147) |
+| **Barnes & Noble** | Barnes & Noble | $30.00 | Free standard shipping on orders over $60 (exact rate under $60 not shown on page) | [Barnes & Noble product page](https://www.barnesandnoble.com/w/protocols-andrew-d-huberman-phd/1145846225?ean=9781668032145) |
 | **Target** | Target | $21.00 | Not confirmed on product page | [Target product page](https://www.target.com/p/untitled-eg-by-to-be-confirmed-simon-element-hardcover/-/A-92388409) |
 | **Walmart** | Walmart.com | $21.00 | Not confirmed on product page | [Walmart product page](https://www.walmart.com/ip/Protocols-An-Operating-Manual-for-the-Human-Body-Hardcover-9781668032145/6287264693) |
-| **Barnes & Noble** | Barnes & Noble | $30.00 | Free standard shipping on orders over $60 (exact rate under $60 not shown on page) | [Barnes & Noble product page](https://www.barnesandnoble.com/w/protocols-andrew-d-huberman-phd/1145846225?ean=9781668032145) |
-| **Amazon** | not confirmed | not confirmed | not confirmed | [Amazon product page](https://www.amazon.com/dp/1668032147) |
 
-**Why Amazon is marked "not confirmed":** Amazon's product page could not be viewed directly through web search or page inspection, so its current price, seller, and shipping cost are not confirmed rather than guessed.
+
+**Why Amazon is marked "not confirmed":** Amazon's product page could not be viewed directly through web search or page inspection, so its current price, seller, and shipping cost are not confirmed rather than guessed. I had asked in the prompt "If you can't see a price on the store's own page, write "not confirmed" instead of guessing."
 
 ## List Price vs. Discount Analysis
 
