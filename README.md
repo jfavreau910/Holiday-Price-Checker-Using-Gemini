@@ -1,4 +1,3 @@
-[readme.md](https://github.com/user-attachments/files/35891383/readme.md)
 # Holiday-Price-Checker-Using-Gemini
 I created a Holiday Price Checker & Monitoring Guide Using Gemini's Hydrogen Model
 
