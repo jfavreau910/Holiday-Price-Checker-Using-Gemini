@@ -42,5 +42,5 @@ A scheduled daily check is active through **December 10, 2026** with the followi
 
 * **Stores Monitored:** [Amazon](https://www.amazon.com/dp/1668032147), [Barnes & Noble](https://www.barnesandnoble.com/w/protocols-andrew-d-huberman-phd/1145846225?ean=9781668032145), [Target](https://www.target.com/p/untitled-eg-by-to-be-confirmed-simon-element-hardcover/-/A-92388409), and [Walmart](https://www.walmart.com/ip/Protocols-An-Operating-Manual-for-the-Human-Body-Hardcover-9781668032145/6287264693)
 * **Cadence:** Once daily during the daytime until December 10, 2026.
-* **Alert Condition:** Notify only if a **new hardcover** copy sold **directly by the store itself** drops **below $20.00**.
+* **Alert Condition:** Notify me via email only if a **new hardcover** copy sold **directly by the store itself** drops **below $20.00**.
 * **Restrictions:** Read-only web search; no browser or local computer automation, no sign-in, no cart additions, no ZIP code entry, and no purchases.
