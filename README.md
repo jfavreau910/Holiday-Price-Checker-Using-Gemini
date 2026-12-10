@@ -43,3 +43,5 @@ A scheduled daily check is active through **December 10, 2026** with the followi
 * **Cadence:** Once daily during the daytime until December 10, 2026.
 * **Alert Condition:** Notify me via email only if a **new hardcover** copy sold **directly by the store itself** drops **below $20.00**.
 * **Restrictions:** Read-only web search; no browser or local computer automation, no sign-in, no cart additions, no ZIP code entry, and no purchases.
+
+* I was able to confidently make my purchase effective December 10, 2026.
