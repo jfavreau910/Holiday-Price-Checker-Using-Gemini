@@ -3,12 +3,12 @@ I created a Holiday Price Checker & Monitoring Guide Using Gemini's Hydrogen Mod
 
 This document summarizes the US retail pricing, discount context, 6-month price benchmarks, and daily price-drop monitoring setup for a **new, hardcover** copy of *Protocols: An Operating Manual for the Human Body* by Andrew D. Huberman, Ph.D. (published by S&S/Simon Element on September 15, 2026; ISBN-13: `9781668032145`, ISBN-10: `1668032147`).
 
-All checks were conducted on **December 4, 2026** using web search and public page inspection only—without signing in, entering a ZIP code, adding items to a cart, or using personal account data.
+All checks were conducted on **December 10, 2026** using web search and public page inspection only—without signing in, entering a ZIP code, adding items to a cart, or using personal account data.
 
 ## The Initial Prompt I Used: 
 "Find the lowest price today on a new, hardcover copy of "Protocols: An Operating Manual for the Human Body" by Andrew D. Huberman Ph.D, shipped within the US. Check the product pages at Amazon, Barnes and Noble, Walmart, and Target. Use web search only, not this computer or my browser. Only look: don't sign in, add anything to a cart, enter a ZIP code, or purchase anything. Don't use my email, files, location, or past chats. Give me one table with the store, who the seller is, the price, the shipping cost, and a link to the page. If you can't see a price on the store's own page, write "not confirmed" instead of guessing."
 
-## Current Storefront Pricing (December 4, 2026)
+## Current Storefront Pricing (December 10, 2026)
 
 The lowest confirmed single-copy price today is **$21.00**, tied between Target and Walmart (before any applicable shipping or tax).
 
@@ -37,9 +37,9 @@ The lowest confirmed single-copy price today is **$21.00**, tied between Target 
 
 ## Automated Daily Price-Drop Monitoring
 
-A scheduled daily check is active through **December 10, 2026** with the following rules:
+A scheduled daily check is active through **December 20, 2026** with the following rules:
 
 * **Stores Monitored:** [Amazon](https://www.amazon.com/dp/1668032147), [Barnes & Noble](https://www.barnesandnoble.com/w/protocols-andrew-d-huberman-phd/1145846225?ean=9781668032145), [Target](https://www.target.com/p/untitled-eg-by-to-be-confirmed-simon-element-hardcover/-/A-92388409), and [Walmart](https://www.walmart.com/ip/Protocols-An-Operating-Manual-for-the-Human-Body-Hardcover-9781668032145/6287264693)
-* **Cadence:** Once daily during the daytime until December 10, 2026.
+* **Cadence:** Once daily during the daytime until December 20, 2026.
 * **Alert Condition:** Notify me via email only if a **new hardcover** copy sold **directly by the store itself** drops **below $20.00**.
 * **Restrictions:** Read-only web search; no browser or local computer automation, no sign-in, no cart additions, no ZIP code entry, and no purchases.
