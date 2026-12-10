@@ -6,7 +6,7 @@ This document summarizes the US retail pricing, discount context, 6-month price 
 All checks were conducted on **December 10, 2026** using web search and public page inspection only—without signing in, entering a ZIP code, adding items to a cart, or using personal account data.
 
 ## The Initial Prompt I Used: 
-"Find the lowest price today on a new, hardcover copy of "Protocols: An Operating Manual for the Human Body" by Andrew D. Huberman Ph.D, shipped within the US. Check the product pages at Amazon, Barnes and Noble, Walmart, and Target. Use web search only, not this computer or my browser. Only look: don't sign in, add anything to a cart, enter a ZIP code, or purchase anything. Don't use my email, files, location, or past chats. Give me one table with the store, who the seller is, the price, the shipping cost, and a link to the page. If you can't see a price on the store's own page, write "not confirmed" instead of guessing."
+"Find the lowest price today on a new, hardcover copy of "Protocols: An Operating Manual for the Human Body" by Andrew D. Huberman Ph.D, shipped within the US. Check the product pages at Amazon, Barnes and Noble, Walmart, and Target. List the stores alphabetically in the table. Use web search only, not this computer or my browser. Only look: don't sign in, add anything to a cart, enter a ZIP code, or purchase anything. Don't use my email, files, location, or past chats. Give me one table with the store, who the seller is, the price, the shipping cost, and a link to the page. If you can't see a price on the store's own page, write "not confirmed" instead of guessing."
 
 ## Current Storefront Pricing (December 10, 2026)
 
